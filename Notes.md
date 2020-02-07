@@ -8,5 +8,5 @@
 It is a testcase file.
 
 * **describe("A test suite", function (){** : a test scenario. It is a function
-* **it("Should show something", function(){ **: it = testcase. It is a function
+* **it("Should show something", function(){** : it = testcase. It is a function
 * **expect(someText).toEqual(someText);}})** : a validation. Every testcase should have at least 1 validation
