@@ -13,6 +13,7 @@ It is a testcase file.
 
 ### Config file
 We need to define:
+
 *** browserName**: firefox/chrome
 *** framework**: jasmine
 *** specs**: testcases that we want to launch. If we want all: `"e2e/*.specs.js"`
