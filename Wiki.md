@@ -45,7 +45,12 @@ Example of config file:
   `}`
 `};`
 
-### Testcases
+### Other Commands
 
 * **Sleep:** for showing the window several ms `browser.sleep("5000"); `
 * **Maximize:** for maximizing window size `browser.manage().window().maximize();`
+
+### Locators
+* **Inputs:** `element(by.model("first")).sendKeys("4");`
+* **Buttons:** `element(by.buttonText("Go!")).click();`
+* **Drop-down lists:** `element.all(by.options("name")).get(3).click();` 
