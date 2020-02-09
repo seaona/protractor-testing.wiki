@@ -44,3 +44,8 @@ Example of config file:
     `defaultTimeoutInterval: 30000`
   `}`
 `};`
+
+### Testcases
+
+* **Sleep:** for showing the window several ms `browser.sleep("5000"); `
+* **Maximize:** for maximizing window size `browser.manage().window().maximize();`
