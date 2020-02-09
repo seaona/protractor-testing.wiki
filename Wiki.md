@@ -17,7 +17,10 @@ We need to define:
 * **browserName**: firefox/chrome
 * **framework**: jasmine
 * **specs**: testcases that we want to launch. If we want all: `"e2e/*.specs.js"`
-* **directConnect=true**: we do not need to start selenium server manually, selenium server will be started automatically and your test will be run when you execute the protractor test.
+* **directConnect**: if set true, we do not need to start selenium server manually, selenium server will be started automatically and your test will be run when you execute the protractor test.
+* **baseUrl**: This is a common way to parameterize your tests - execute the same tests against different environments. This though requires not hardcoding absolute URLs in your tests. E.g. instead of using browser.get("https://dev.app.com") use **browser.get(browser.params.baseUrl)** and having baseUrl coming from an environment-specific configuration. Using **browser.getCurrentUrl()** and extract the environment information from a current URL.
+
+Example of config file:
 
 `exports.config = {`
   `directConnect: true,`
