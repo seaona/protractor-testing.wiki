@@ -17,6 +17,7 @@ We need to define:
 * **browserName**: firefox/chrome
 * **framework**: jasmine
 * **specs**: testcases that we want to launch. If we want all: `"e2e/*.specs.js"`
+* **directConnect=true**: we do not need to start selenium server manually, selenium server will be started automatically and your test will be run when you execute the protractor test.
 
 `exports.config = {`
   `directConnect: true,`
